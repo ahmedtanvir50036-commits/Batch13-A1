@@ -1,0 +1,197 @@
+*{
+   margin: 0%;
+   padding: 0%;
+    box-sizing: border-box;
+}
+.header-nav{
+   /*width:1600px ;
+   height: 92px;*/
+   display: flex;
+  align-items: center;
+ padding: 16px 120px;
+   justify-content: space-between;
+}
+.header-list{
+    display: flex;
+    gap: 31px;
+}
+.header-list a{
+    text-decoration: none;
+    color: #000000;
+    font-size: 20px;
+    margin: 32px;
+}
+ .btn {
+    font-size: 16px;
+    font: bold;
+    padding: 12.5px 16px ;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    background:#30B868;
+}
+.section-useimg{
+background-image: url("../assets/hero-bg.png");
+height: 670px;
+width: 100%;
+background-repeat: no-repeat;
+justify-content: center;
+text-align: center;
+  }
+  .twelve{
+   padding: 70px;
+    text-align: center;
+    justify-content: space-between;
+  }
+  .twelve h1{
+   margin-top: 30px;
+   font-size: 72px;
+  }
+  .twelve .just{
+   color: #30B868;
+  }
+   .twelve p{
+      font-size: 18px;
+      color: #FFFFFF;
+   }
+   .twelve button{
+      margin-top: 20px;
+   }
+   .twelve .boton{
+      font-size: 16px;
+    font: bold;
+    padding: 12.5px 16px ;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    margin-left: 16px;
+
+   }
+   .btn-open{
+      padding: 10px;
+      border-radius: 30px;
+      color: #30B868;
+   }
+  .section-div{
+    text-align: center;
+    margin:0 auto;
+  }
+  .Notes{
+    text-align: center;
+    margin-top: 40PX;
+
+  }
+  .Notes h2{
+    font-size: 48px;
+    color: #000000;
+  }
+  .Notes p{
+    margin-top: 16px;
+    color:#627382;
+    
+  }
+  .card{
+    display: flex;
+    padding:0 auto;
+    gap: 20px;
+    margin: 120px;
+    margin-top: 44px;
+    
+
+  }
+   .pic{
+    background-color: rgb(226, 79, 79);
+    border-radius: 60%;
+
+   }
+ .card-one{
+     height: 350px;
+     width: 322px;
+     padding: 69.5px ;
+     box-shadow: 0 4px 10px  #627382;
+     margin: 0 auto;
+     text-align: center;
+ }
+ .card-one h3{
+    font-size: 24px;
+    color: black;
+    margin-top: 20px;
+ }
+.card-one  p{
+    color: #627382;
+    font-size: 20px;
+    margin-top: 10px;
+    
+}
+.div-ready{
+    background-color: #F7F6F2;
+    display: flex;
+    margin: 0 120px;
+    height: 300px;
+  flex-direction: column;
+  align-items: center;
+  
+
+}
+.div-ready h1{
+margin-top: 100px;
+font-size: 40px;
+font-style: bold;
+ }
+ .div-ready h3{
+    font-size: 16px;
+    color: #627382;
+    margin-top: 16px;
+ }
+ .div-ready button{
+    display: flex;
+    text-align: center;
+    color: #0b0202;
+    margin-top:24px ;
+ }
+ .brain{
+    display: flex;
+    margin:120px ;
+ }
+ .brain-data{
+   margin: 60px;
+   padding: 70px;
+ }
+ .brain-data h3{
+    font-size: 16px;
+    color: #469165;
+ }
+ .brain-data h1{
+    font-size: 48px;
+    margin-top: 16px;
+
+ }
+ .brain-data p{
+    font-size: 16px;
+    color: #627382;
+    margin-top: 10px;
+ }
+ .line h2{
+  display: flex;
+    margin-top: 16px;
+    font-size: 16px;
+ }
+ .last{
+    background-color: rgb(21, 21, 75);
+    color: white;
+   
+ }
+ .logo{
+    background-color: white;
+ }
+ .last-icon{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+ }
+ .last-line{
+    text-align: center;
+    padding: 20px;
+    
+ }
